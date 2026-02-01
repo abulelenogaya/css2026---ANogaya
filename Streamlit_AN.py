@@ -9,7 +9,7 @@ Created on Sun Feb  1 09:08:44 2026
 import streamlit as st
 import pandas as pd
 import numpy as np
-import emoji as em
+
 
 # Title of the app
 st.title("Researcher Profile Page")
